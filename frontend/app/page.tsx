@@ -159,7 +159,7 @@ export default function Home() {
       <div className={styles.chatContainer}>
         {/* Header */}
         <div className={styles.header}>
-          <button className={styles.headerButton} onClick={() => setMessages([]) || fetchWelcome()}>
+          <button className={styles.headerButton} onClick={() => { setMessages([]); fetchWelcome(); }}>
             ←
           </button>
           <img src="/logo.svg" alt="Jobber" className={styles.logo} />
