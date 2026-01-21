@@ -1,0 +1,30 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+[33mPress CTRL+C to quit[0m
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 144-325-623
+127.0.0.1 - - [21/Jan/2026 12:41:52] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:42:06] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:52:17] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:52:17] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:57:21] "GET /api/category/quotes_work HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:57:23] "GET /api/answer/convert_quote HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:57:29] "GET /api/category/scheduling HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 12:57:31] "GET /api/answer/schedule_views HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:07:49] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:07:49] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:07:50] "GET /api/category/scheduling HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:07:52] "GET /api/answer/navigate_schedule HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:32:13] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:32:13] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:32:16] "GET /api/category/scheduling HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:32:19] "GET /api/answer/find_time HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:58:00] "GET /api/welcome HTTP/1.1" 200 -
+127.0.0.1 - - [21/Jan/2026 13:58:00] "GET /api/welcome HTTP/1.1" 200 -
+ * Detected change in '/Users/emekeobuseh/csagent-jobber/backend/app.py', reloading
+ * Restarting with stat
+ * Debugger is active!
+ * Debugger PIN: 144-325-623

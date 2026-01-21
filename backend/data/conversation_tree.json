@@ -1,0 +1,96 @@
+{
+  "welcome": {
+    "message": "Hi! I'm Jobber Bot. How can I help you today?",
+    "options": ["quotes_work", "scheduling"]
+  },
+  "categories": {
+    "quotes_work": {
+      "id": "quotes_work",
+      "label": "Quotes & Work",
+      "message": "What would you like to know about Quotes & Work?",
+      "subcategories": ["create_quote", "automations", "convert_quote"]
+    },
+    "scheduling": {
+      "id": "scheduling",
+      "label": "Scheduling",
+      "message": "What would you like to know about Scheduling?",
+      "subcategories": ["navigate_schedule", "schedule_views", "find_time"]
+    }
+  },
+  "subcategories": {
+    "create_quote": {
+      "id": "create_quote",
+      "label": "Create a new quote",
+      "category": "quotes_work"
+    },
+    "automations": {
+      "id": "automations",
+      "label": "Set up automations",
+      "category": "quotes_work"
+    },
+    "convert_quote": {
+      "id": "convert_quote",
+      "label": "Convert quote to job",
+      "category": "quotes_work"
+    },
+    "navigate_schedule": {
+      "id": "navigate_schedule",
+      "label": "Navigate the schedule",
+      "category": "scheduling"
+    },
+    "schedule_views": {
+      "id": "schedule_views",
+      "label": "Schedule views (day/week/month)",
+      "category": "scheduling"
+    },
+    "find_time": {
+      "id": "find_time",
+      "label": "Find a time / book work",
+      "category": "scheduling"
+    }
+  },
+  "answers": {
+    "create_quote": {
+      "id": "create_quote",
+      "title": "Create a New Quote",
+      "answer": "You can create a new quote from the More Actions button on a Client Page, the Create button on the side navigation, or + New Quote on the Quotes list. Add a title, select a client, add line items with products/services, and customize the client view settings before saving.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/115009378727-Quote-Basics",
+      "linkText": "View full guide on Quote Basics"
+    },
+    "automations": {
+      "id": "automations",
+      "title": "Set Up Automations",
+      "answer": "Automations in Jobber handle repetitive tasks automatically. You can set up quote follow-ups, invoice follow-ups, auto-draft quotes from requests, and high-value quote alerts. Navigate to Settings > Automations to configure them.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/24244124296471-Automations",
+      "linkText": "View full guide on Automations"
+    },
+    "convert_quote": {
+      "id": "convert_quote",
+      "title": "Convert Quote to Job",
+      "answer": "To convert a quote to a job, open the quote and click More > Convert to Job. The job will have the same line items and costs as the quote. You can also use 'Save and Convert to Job' when saving a new quote to do this in one step.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/115009378727-Quote-Basics",
+      "linkText": "View full guide on Quote Basics"
+    },
+    "navigate_schedule": {
+      "id": "navigate_schedule",
+      "title": "Navigate the Schedule",
+      "answer": "Your schedule is the central hub for managing jobs, visits, tasks, and appointments. Use the month/year selector to jump to dates, back/forward buttons to navigate periods, and the Today button to return to current date. Filter by team members or calendar item types.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/29840886387351-New-Schedule",
+      "linkText": "View full guide on the New Schedule"
+    },
+    "schedule_views": {
+      "id": "schedule_views",
+      "title": "Schedule Views",
+      "answer": "Jobber offers Month, Week, and Day views. Month view is great for long-term planning. Week view shows a grid with appointments as color-coded blocks. Day view can be vertical (by team member) or horizontal (by time) - perfect for dispatching.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/29840886387351-New-Schedule",
+      "linkText": "View full guide on Schedule Views"
+    },
+    "find_time": {
+      "id": "find_time",
+      "title": "Find a Time / Book Work",
+      "answer": "Use the 'Find a Time' button to quickly create appointments. It highlights open availability on your schedule based on team member working hours and existing appointments. Add client details, line items, and assign team members - drive time is calculated automatically.",
+      "link": "https://help.getjobber.com/hc/en-us/articles/29840886387351-New-Schedule",
+      "linkText": "View full guide on Find a Time"
+    }
+  }
+}
